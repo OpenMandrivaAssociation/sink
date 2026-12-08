@@ -16,7 +16,7 @@ Group:          Applications/Desktop
 License:        GPL
 URL:            https://www.kube-project.com/
 %if 0%{snapshot}
-Release:	0.%{snapshot}.1
+Release:	0.%{snapshot}.2
 # https://invent.kde.org/pim/sink
 Source0:	https://invent.kde.org/pim/sink/-/archive/master/sink-master.tar.bz2
 %else
