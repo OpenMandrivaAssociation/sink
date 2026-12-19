@@ -14,7 +14,7 @@ Summary:        Backend for the Kube mail system
 
 Group:          Applications/Desktop
 License:        GPL
-URL:            https://www.kube-project.com/
+URL:            https://community.kde.org/KDE_PIM
 %if 0%{snapshot}
 Release:	0.%{snapshot}.2
 # https://invent.kde.org/pim/sink
